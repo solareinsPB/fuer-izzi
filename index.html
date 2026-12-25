@@ -567,7 +567,7 @@ figure{margin:0}
     ctx.beginPath(); ctx.arc(b.x,b.y,R,0,6.2832); ctx.fill();
     var d = Math.sqrt((b.x-a.x)*(b.x-a.x) + (b.y-a.y)*(b.y-a.y)), n = Math.max(1, Math.ceil(d/(CELL*.8)));
     for(var i=0; i<=n; i++) mark(a.x + (b.x-a.x)*i/n, a.y + (b.y-a.y)*i/n);
-    if(hit/grid.length > .85) finish();
+    if(hit/grid.length > .75) finish();
   }
   function at(e){ var r = cv.getBoundingClientRect(); return {x:e.clientX - r.left, y:e.clientY - r.top}; }
   if(ctx){
